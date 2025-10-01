@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Book Haven Bookstore</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo-link">
+                <svg class="logo" width="50" height="50" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10L90 30V90L50 70L10 90V30L50 10Z" stroke="#EE583F" stroke-width="8" stroke-linejoin="round"/>
+                    <path d="M50 70V10" stroke="#EE583F" stroke-width="8"/>
+                    <path d="M30 45C30 56.0457 38.9543 65 50 65C61.0457 65 70 56.0457 70 45C70 33.9543 61.0457 25 50 25C38.9543 25 30 33.9543 30 45Z" stroke="#EE583F" stroke-width="8"/>
+                </svg>
+                <span class="logo-text">Book Haven</span>
+            </a>
+            <nav class="main-nav">
+                <button class="hamburger-menu" id="hamburger-menu" aria-label="Open navigation menu">☰</button>
+                <ul id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <div class="about-us">
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>Book Haven Bookstore is a local treasure for book enthusiasts, offering a diverse selection of books, magazines, journals, and office supplies. With a deep-rooted commitment to fostering literary exploration and a love for reading, we are excited to launch our online presence.</p>
+                        <p>Serving a broad audience of book lovers and knowledge seekers, our central goal is to amplify our visibility, cultivate a vibrant literary community, and simplify the process of book inquiries and purchases.</p>
+                        <h2>Hours of Operation</h2>
+                        <ul>
+                            <li><strong>Monday-Friday:</strong> 9 a.m. to 8 p.m.</li>
+                            <li><strong>Saturday:</strong> 10 a.m. to 6 p.m.</li>
+                            <li><strong>Sunday:</strong> 11 a.m. to 5 p.m.</li>
+                        </ul>
+                    </div>
+                    <div class="feedback-form">
+                        <h2>Feedback & Custom Orders</h2>
+                        <p>Have a question, feedback, or a request for a custom order? Let us know!</p>
+                        <form id="feedback-form">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn-outline">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-column">
+                <h4>Subscribe to Our Newsletter</h4>
+                <form id="subscribe-form">
+                    <input type="email" id="subscribe-email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn-outline">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <div class="social-media-links">
+                    <a href="#" aria-label="Facebook">FB</a>
+                    <a href="#" aria-label="Instagram">IN</a>
+                    <a href="#" aria-label="Twitter">TW</a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-nav">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="events.html">Events</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2025 Book Haven Bookstore. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
